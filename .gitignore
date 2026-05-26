@@ -1,0 +1,67 @@
+# ============================================================
+# .gitignore untuk Sleep Quality Predictor
+# ============================================================
+
+# --- Virtual environment & Python cache ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Notebook checkpoints ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Test & lint cache ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# --- Build artifacts ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code internal ---
+.claude/
+
+# --- DVC cache (file pointer .dvc tetap di-track) ---
+/.dvc/cache/
+/.dvc/tmp/
+/.dvc/plots/
+
+# --- Snapshots & artifacts hasil run (bukan canonical raw) ---
+data/raw/snapshot_*.csv
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Secrets / credentials (jangan pernah commit!) ---
+.env
+.env.local
+*.pem
+*.key
+secrets.json
+huggingface_token.txt

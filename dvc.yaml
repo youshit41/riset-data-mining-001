@@ -1,0 +1,17 @@
+stages:
+  preprocess:
+    cmd: python -m src.preprocess
+    deps:
+      - data/raw/Sleep_health_and_lifestyle_dataset.csv
+      - src/preprocess.py
+    outs:
+      - data/processed
+
+  train:
+    cmd: python -m src.modeling --cv
+    deps:
+      - data/processed
+      - src/modeling.py
+    outs:
+      - models
+      - reports/metrics.json

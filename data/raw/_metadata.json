@@ -1,0 +1,48 @@
+{
+  "dataset_name": "Sleep Health and Lifestyle Dataset",
+  "source_file": "Sleep_health_and_lifestyle_dataset.csv",
+  "snapshot_file": "snapshot_20260424_101522.csv",
+  "collected_at": "2026-04-24T10:15:22",
+  "n_rows": 374,
+  "n_cols": 13,
+  "columns": [
+    "Person ID",
+    "Gender",
+    "Age",
+    "Occupation",
+    "Sleep Duration",
+    "Quality of Sleep",
+    "Physical Activity Level",
+    "Stress Level",
+    "BMI Category",
+    "Blood Pressure",
+    "Heart Rate",
+    "Daily Steps",
+    "Sleep Disorder"
+  ],
+  "target": "Quality of Sleep",
+  "sha256": "1efe7b6f781ff88078d08d81fe136cff98b1b0c32560f35f8650ca5984b77841",
+  "missing_summary": {
+    "Person ID": 0,
+    "Gender": 0,
+    "Age": 0,
+    "Occupation": 0,
+    "Sleep Duration": 0,
+    "Quality of Sleep": 0,
+    "Physical Activity Level": 0,
+    "Stress Level": 0,
+    "BMI Category": 0,
+    "Blood Pressure": 0,
+    "Heart Rate": 0,
+    "Daily Steps": 0,
+    "Sleep Disorder": 219
+  },
+  "target_distribution": {
+    "4": 5,
+    "5": 7,
+    "6": 105,
+    "7": 77,
+    "8": 109,
+    "9": 71
+  }
+}

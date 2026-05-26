@@ -1,0 +1,11 @@
+{
+  "training_size": 285,
+  "val_size": 32,
+  "val_metrics": {
+    "accuracy": 0.96875,
+    "macro_f1": 0.9749019607843138,
+    "qwk": 0.9881129271916791
+  },
+  "n_epochs_run": 39,
+  "n_classes": 5
+}

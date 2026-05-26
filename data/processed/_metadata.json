@@ -1,0 +1,212 @@
+{
+  "created_at": "2026-05-26T02:05:33",
+  "random_state": 42,
+  "num_features": [
+    "Age",
+    "Sleep Duration",
+    "Physical Activity Level",
+    "Stress Level",
+    "Heart Rate",
+    "Daily Steps",
+    "Systolic"
+  ],
+  "cat_features": [
+    "Gender",
+    "Occupation",
+    "BMI Category",
+    "Sleep Disorder"
+  ],
+  "cat_cardinalities": [
+    2,
+    11,
+    3,
+    3
+  ],
+  "cat_categories": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Occupation": [
+      "Accountant",
+      "Doctor",
+      "Engineer",
+      "Lawyer",
+      "Manager",
+      "Nurse",
+      "Sales Representative",
+      "Salesperson",
+      "Scientist",
+      "Software Engineer",
+      "Teacher"
+    ],
+    "BMI Category": [
+      "Normal",
+      "Obese",
+      "Overweight"
+    ],
+    "Sleep Disorder": [
+      "Insomnia",
+      "No Disorder",
+      "Sleep Apnea"
+    ]
+  },
+  "target_name": "Quality of Sleep",
+  "target_map": {
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 4
+  },
+  "target_inverse": {
+    "0": "Low (4-5)",
+    "1": "6",
+    "2": "7",
+    "3": "8",
+    "4": "9"
+  },
+  "n_classes": 5,
+  "class_merge_note": "Kelas asli 4 dan 5 (n=5, n=7) digabung jadi index 0 ('Low (4-5)').",
+  "dropped_features": [
+    "Diastolic (multikolinearitas dengan Systolic)"
+  ],
+  "test_size": 0.15,
+  "n_splits": 5,
+  "folds": [
+    {
+      "train": 253,
+      "val": 64,
+      "train_class_dist": {
+        "0": 8,
+        "1": 71,
+        "2": 52,
+        "3": 74,
+        "4": 48
+      },
+      "val_class_dist": {
+        "0": 2,
+        "1": 18,
+        "2": 13,
+        "3": 19,
+        "4": 12
+      },
+      "cat_cardinalities": [
+        2,
+        11,
+        3,
+        3
+      ],
+      "fold": 0
+    },
+    {
+      "train": 253,
+      "val": 64,
+      "train_class_dist": {
+        "0": 8,
+        "1": 71,
+        "2": 52,
+        "3": 74,
+        "4": 48
+      },
+      "val_class_dist": {
+        "0": 2,
+        "1": 18,
+        "2": 13,
+        "3": 19,
+        "4": 12
+      },
+      "cat_cardinalities": [
+        2,
+        11,
+        3,
+        3
+      ],
+      "fold": 1
+    },
+    {
+      "train": 254,
+      "val": 63,
+      "train_class_dist": {
+        "0": 8,
+        "1": 72,
+        "2": 52,
+        "3": 74,
+        "4": 48
+      },
+      "val_class_dist": {
+        "0": 2,
+        "1": 17,
+        "2": 13,
+        "3": 19,
+        "4": 12
+      },
+      "cat_cardinalities": [
+        2,
+        10,
+        3,
+        3
+      ],
+      "fold": 2
+    },
+    {
+      "train": 254,
+      "val": 63,
+      "train_class_dist": {
+        "0": 8,
+        "1": 71,
+        "2": 52,
+        "3": 75,
+        "4": 48
+      },
+      "val_class_dist": {
+        "0": 2,
+        "1": 18,
+        "2": 13,
+        "3": 18,
+        "4": 12
+      },
+      "cat_cardinalities": [
+        2,
+        11,
+        3,
+        3
+      ],
+      "fold": 3
+    },
+    {
+      "train": 254,
+      "val": 63,
+      "train_class_dist": {
+        "0": 8,
+        "1": 71,
+        "2": 52,
+        "3": 75,
+        "4": 48
+      },
+      "val_class_dist": {
+        "0": 2,
+        "1": 18,
+        "2": 13,
+        "3": 18,
+        "4": 12
+      },
+      "cat_cardinalities": [
+        2,
+        11,
+        3,
+        3
+      ],
+      "fold": 4
+    }
+  ],
+  "test_size_n": 57,
+  "test_class_dist": {
+    "0": 2,
+    "1": 16,
+    "2": 12,
+    "3": 16,
+    "4": 11
+  }
+}

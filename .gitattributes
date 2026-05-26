@@ -1,0 +1,9 @@
+# Pastikan shell script tetap LF (Unix line endings) saat di-push dari Windows ke
+# HuggingFace Spaces (Linux container). CRLF akan membuat shebang #!/bin/bash gagal.
+*.sh text eol=lf
+Dockerfile text eol=lf
+
+# Git LFS untuk artefak model (file binary > 10MB sebaiknya pakai LFS)
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.joblib filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text

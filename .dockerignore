@@ -1,0 +1,40 @@
+# Virtualenv & cache
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Git & DVC metadata
+.git/
+.gitignore
+.dvc/
+.dvcignore
+*.dvc
+
+# Notebooks dan artefak EDA (tidak dipakai serving)
+notebooks/
+reports/
+*.ipynb
+*.ipynb_checkpoints
+
+# Raw data dan fold CV (serving cuma butuh _metadata.json + final_*.* di models/)
+data/raw/
+data/processed/fold_*/
+data/processed/test.pt
+data/processed/test_num_scaler.joblib
+data/processed/test_cat_encoder.joblib
+data/dataset_registry.json
+Sleep_health_and_lifestyle_dataset.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
+
+# Logs
+*.log
